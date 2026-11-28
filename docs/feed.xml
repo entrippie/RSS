@@ -5,9 +5,49 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:39:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:56:23 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
+      <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
+      <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you&amp;#x27;ve taken it. The code is part of Samsung&amp;#x27;s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
+      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
+      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
+      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &amp;quot;design&amp;quot; than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you&amp;#x27;re very likely to get a useful result, and you may even get one that&amp;#x27;s aesthetically impressive. Most…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
+      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>datasette-charts 0.4a0</title>
       <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
@@ -2137,46 +2177,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called &amp;quot;killer robots.&amp;quot; Eventually, representatives left the meetings agreeing to &amp;quot;start discussing options&amp;quot; after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Here are the top AI agents that can live in your text messages</title>
-      <link>https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/</guid>
-      <pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is selling an AI version of your face to this microdrama startup the future of Hollywood?</title>
-      <link>https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/</guid>
-      <pubDate>Sat, 21 Nov 2026 16:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An actor has licensed his face to a microdrama startup — in a trend that&amp;#x27;s already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can Anthropic afford to put safety first?</title>
-      <link>https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure</link>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure</guid>
-      <pubDate>Sat, 21 Nov 2026 15:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that important for this conversation, except to […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Chess.com’s next move is a new hub for classic games, from mahjong to sudoku</title>
-      <link>https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai</link>
-      <guid isPermaLink="true">https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai</guid>
-      <pubDate>Sat, 21 Nov 2026 14:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word. They&amp;#x27;re all part of Chess&amp;#x27;s new Classic Games platform, which is launching […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
