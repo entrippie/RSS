@@ -1,5 +1,14 @@
 [
  {
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1795898700
+ },
+ {
   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
@@ -34,6 +43,15 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1795874400
+ },
+ {
+  "title": "datasette-charts-pie 0.1a0",
+  "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+  "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1795847303
  },
  {
   "title": "datasette-charts 0.4a0",
@@ -1906,50 +1924,5 @@
   "section": "News",
   "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
   "ts": 1795352400
- },
- {
-  "title": "Perplexity and Intelligence",
-  "link": "https://openai.com/index/perplexity-and-intelligence",
-  "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-  "source": "OpenAI",
-  "section": "Research labs",
-  "source_feed": "https://openai.com/news/rss.xml",
-  "ts": 1795305600
- },
- {
-  "title": "Muru",
-  "link": "https://simonwillison.net/2026/Nov/21/muru/",
-  "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1795305388
- },
- {
-  "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-  "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-  "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1795297030
- },
- {
-  "title": "A tale of two Nvidias",
-  "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-  "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1795295262
- },
- {
-  "title": "The UN fails to agree on rules regulating ‘killer robots’",
-  "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-  "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1795291417
  }
 ]

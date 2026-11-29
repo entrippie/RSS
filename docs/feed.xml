@@ -5,9 +5,19 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:56:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:17:13 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
       <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
@@ -47,6 +57,16 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-charts-pie 0.1a0</title>
+      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</guid>
+      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-charts-pie 0.1a0 I don&amp;#x27;t like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization&lt;/p&gt;</description>
     </item>
     <item>
       <title>datasette-charts 0.4a0</title>
@@ -2127,56 +2147,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers&amp;#x27; inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Like so many things with AI, it&amp;#x27;s not […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Perplexity and Intelligence</title>
-      <link>https://openai.com/index/perplexity-and-intelligence</link>
-      <guid isPermaLink="true">https://openai.com/index/perplexity-and-intelligence</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Muru</title>
-      <link>https://simonwillison.net/2026/Nov/21/muru/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/21/muru/</guid>
-      <pubDate>Sat, 21 Nov 2026 23:56:28 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he&amp;#x27;s been publishing an extraordinarily detailed account of…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance</title>
-      <link>https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/</guid>
-      <pubDate>Sat, 21 Nov 2026 21:37:10 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Signal is limiting users&amp;#x27; ability to take screenshots in both its Android and iOS apps.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A tale of two Nvidias</title>
-      <link>https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/</guid>
-      <pubDate>Sat, 21 Nov 2026 21:07:42 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The UN fails to agree on rules regulating ‘killer robots’</title>
-      <link>https://www.theverge.com/tech/1039554/un-regulations-killer-robots</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1039554/un-regulations-killer-robots</guid>
-      <pubDate>Sat, 21 Nov 2026 20:03:37 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called &amp;quot;killer robots.&amp;quot; Eventually, representatives left the meetings agreeing to &amp;quot;start discussing options&amp;quot; after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
