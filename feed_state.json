@@ -1,5 +1,77 @@
 [
  {
+  "title": "Fantastic ML Discoveries and Where to Find Them",
+  "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+  "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a…",
+  "source": "Berkeley AI Research",
+  "section": "Research labs",
+  "source_feed": "https://bair.berkeley.edu/blog/feed.xml",
+  "ts": 1796461200
+ },
+ {
+  "title": "Quoting Lawrence Lessig",
+  "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1796451258
+ },
+ {
+  "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1796434148
+ },
+ {
+  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+  "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1796429687
+ },
+ {
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1796428486
+ },
+ {
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1796427250
+ },
+ {
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1796422055
+ },
+ {
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1796418162
+ },
+ {
   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
@@ -79,6 +151,15 @@
   "section": "News",
   "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
   "ts": 1796385600
+ },
+ {
+  "title": "BAIR at NeurIPS 2026",
+  "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+  "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members,…",
+  "source": "Berkeley AI Research",
+  "section": "Research labs",
+  "source_feed": "https://bair.berkeley.edu/blog/feed.xml",
+  "ts": 1796374800
  },
  {
   "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
@@ -378,6 +459,15 @@
   "ts": 1796342400
  },
  {
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+  "source": "OpenAI",
+  "section": "Research labs",
+  "source_feed": "https://openai.com/news/rss.xml",
+  "ts": 1796342400
+ },
+ {
   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
   "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
   "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows…",
@@ -538,6 +628,15 @@
   "section": "Research labs",
   "source_feed": "https://openai.com/news/rss.xml",
   "ts": 1796299200
+ },
+ {
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+  "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48…",
+  "source": "Berkeley AI Research",
+  "section": "Research labs",
+  "source_feed": "https://bair.berkeley.edu/blog/feed.xml",
+  "ts": 1796288400
  },
  {
   "title": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -2149,23 +2248,5 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1795874400
- },
- {
-  "title": "datasette-charts-pie 0.1a0",
-  "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-  "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1795847303
- },
- {
-  "title": "datasette-charts 0.4a0",
-  "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-  "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1795823837
  }
 ]

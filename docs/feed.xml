@@ -5,9 +5,89 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:44:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:36:56 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fantastic ML Discoveries and Where to Find Them</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/05/fantasticml/</link>
+      <guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/05/fantasticml/</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Berkeley AI Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Lawrence Lessig</title>
+      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Explaining why its quarterly report is late, the company pointed to a problem with the &amp;quot;tone at the top.&amp;quot;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Talk Python: Hello Python 3.15, now we can use 3.11 I&amp;#x27;m the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here&amp;#x27;s a video intro to what that can do and why it&amp;#x27;s useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</guid>
+      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</guid>
+      <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI&amp;#x27;s pilot for hosting independent evaluators in its lab is already running into complaints.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
       <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
@@ -97,6 +177,16 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AI-generated video isn&amp;#x27;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&amp;#x27;s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BAIR at NeurIPS 2026</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/</link>
+      <guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Berkeley AI Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;--&amp;gt; The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members,…&lt;/p&gt;</description>
     </item>
     <item>
       <title>Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies</title>
@@ -429,6 +519,16 @@
       <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/sierra-internal-ai-codex</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
       <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</guid>
@@ -607,6 +707,16 @@
       <category>Research labs</category>
       <source url="https://openai.com/news/rss.xml">OpenAI</source>
       <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Delete the Paper, Beat the Authors: Introducing FrontierCS 2</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/03/fcs2/</link>
+      <guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Berkeley AI Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48…&lt;/p&gt;</description>
     </item>
     <item>
       <title>Pillsbury is rethinking access to its collective legal knowledge</title>
@@ -2397,26 +2507,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-charts-pie 0.1a0</title>
-      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-charts-pie 0.1a0 I don&amp;#x27;t like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-charts 0.4a0</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-charts/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:57:17 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn&amp;#x27;t actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
