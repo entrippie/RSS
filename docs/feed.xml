@@ -5,9 +5,69 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:36:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:23:44 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the &amp;quot;frontier SI companies&amp;quot; referred to […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;YouTube stopped short of removing or fully demonetizing AI-generated music.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Joint statement from OpenAI and Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Fantastic ML Discoveries and Where to Find Them</title>
       <link>https://bair.berkeley.edu/blog/2026/12/05/fantasticml/</link>
@@ -17,6 +77,16 @@
       <category>Research labs</category>
       <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
       <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Quoting Lawrence Lessig</title>
@@ -2467,46 +2537,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
-      <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</guid>
-      <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you&amp;#x27;ve taken it. The code is part of Samsung&amp;#x27;s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
-      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
-      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &amp;quot;design&amp;quot; than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you&amp;#x27;re very likely to get a useful result, and you may even get one that&amp;#x27;s aesthetically impressive. Most…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
-      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
