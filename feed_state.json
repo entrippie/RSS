@@ -1,5 +1,32 @@
 [
  {
+  "title": "Apple could build an App Store for AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1796584319
+ },
+ {
+  "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+  "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1796574756
+ },
+ {
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1796574075
+ },
+ {
   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.…",
@@ -2284,14 +2311,5 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1795987771
- },
- {
-  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-  "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-  "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1795966560
  }
 ]
