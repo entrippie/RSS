@@ -5,9 +5,39 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:23:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:23:56 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
+      <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir&amp;#x27;s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
       <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
@@ -2527,16 +2557,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
