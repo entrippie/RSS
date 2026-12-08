@@ -5,9 +5,139 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:58:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:54:53 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&amp;#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&amp;#x27;s video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Instinct and DoorDash team up for agent-led deliveries</title>
+      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:21:34 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &amp;quot;nano&amp;quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
+      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The new label doesn&amp;#x27;t indicate that there was no or minimal use of AI in the creation process.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI’s cryptography scare exposed a communication problem that isn’t going away</title>
+      <link>https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:28:21 +0000</pubDate>
+      <dc:creator>MIT Technology Review</dc:creator>
+      <category>News</category>
+      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
+      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nvidia, Microsoft, and OpenAI team up to connect AI agents</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect</guid>
+      <pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing &amp;quot;Interoperable Context&amp;quot; standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
+      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
+      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tesla said it is also dissolving its special committee that was formed to handle the merger.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cohere updates its open source transcription model, launches a nano version</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cohere&amp;#x27;s Transcription model has a mode to clean speech, which is suitable for dictation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Welcome to the age of AI paranoia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</guid>
+      <pubDate>Mon, 07 Dec 2026 12:30:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Hollywood has increasingly embraced AI, but many people have made it clear that they won&amp;#x27;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&amp;#x27;t open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn&amp;#x27;t […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI’s chief scientist: “We must establish a stopping point”</title>
+      <link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:21:08 +0000</pubDate>
+      <dc:creator>MIT Technology Review</dc:creator>
+      <category>News</category>
+      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
+      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-llm 0.3a0</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette&amp;#x27;s internal database, and the page shows a history of who changed what. #14 Today&amp;#x27;s advent calendar video includes a demo of this feature at 4m26s .…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>LLM UI Smells &amp; How to Avoid Them</title>
       <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
@@ -317,6 +447,16 @@
       <category>arXiv papers</category>
       <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
       <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Abliteration tools remove refusal from open-weight large language models (LLMs) by weight editing, and the released model is chosen from a search by a selection rule that caps its divergence from the original. Tools are usually compared with keyword refusal counts on tuning prompts, without reporting that rule. This study rebuilt archived Heretic 1.x models with general- and code-derived refusal…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Research labs</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
@@ -2307,256 +2447,6 @@
       <category>arXiv papers</category>
       <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
       <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Contradiction retrieval is a task that asks a system to find, in a large corpus, the passages that contradict an input query statement. Past work has argued that cosine similarity cannot express this relation. We present MOLDCAST, a contradiction detector whose score is a single inner product, so that any standard vector index can apply it to a whole corpus. MOLDCAST describes each passage by…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic says its AI hasn’t broken current encryption standards</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</guid>
-      <pubDate>Mon, 30 Nov 2026 23:06:28 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &amp;quot;Cryptography Incident Review Group,&amp;quot; followed by a link to a bare-bones website. The site listed &amp;quot;a group of cryptographers&amp;quot; from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>State of Open Source on Hugging Face: Fall 2026</title>
-      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
-      <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</guid>
-      <pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A few hours after Anthropic&amp;#x27;s Dario Amodei proposed laws to pace AI, OpenAI&amp;#x27;s Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The College Board says SAT test taker data was breached with help from AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</guid>
-      <pubDate>Mon, 30 Nov 2026 20:32:52 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used &amp;quot;sophisticated AI tools&amp;quot; to access systems used to […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</title>
-      <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</guid>
-      <pubDate>Mon, 30 Nov 2026 20:09:28 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI&amp;#x27;s latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Week Progress</title>
-      <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/30/week-progress/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:57:27 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&amp;#x27;m currently 72% of the way through my allowance and it&amp;#x27;s Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic ,…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bringing climate risk into focus with GenFocal</title>
-      <link>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</link>
-      <guid isPermaLink="true">https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:25:53 +0000</pubDate>
-      <dc:creator>Google Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Climate &amp;amp; Sustainability&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI countersues Apple for allegedly stealing trade secrets</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</guid>
-      <pubDate>Mon, 30 Nov 2026 19:14:07 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with &amp;quot;threats and coercion,&amp;quot; and using unfair […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI has helped crack the No. 1 problem in math. What now?</title>
-      <link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</guid>
-      <pubDate>Mon, 30 Nov 2026 18:19:07 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Forgotten, or just hidden? Stress testing how AI models unlearn</title>
-      <link>https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:54 +0000</pubDate>
-      <dc:creator>Microsoft Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://www.microsoft.com/en-us/research/feed/">Microsoft Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Microsoft Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
-      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</guid>
-      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google backtracks on controversial AI training policy</title>
-      <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:44:41 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The reversal follows criticism from consumer advocates and a law firm&amp;#x27;s investigation into Google&amp;#x27;s AI training practices.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Here’s what you need to know about AI’s potential threat to encryption</title>
-      <link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:40:30 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nvidia tightens chip controls with new hires and tracking requirements</title>
-      <link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</guid>
-      <pubDate>Mon, 30 Nov 2026 16:15:45 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&amp;quot;We look forward to working with Congress and the Administration to combat smuggling and diversion,&amp;quot; the company said.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
-      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has delayed pretraining its next model six weeks, but critics say the company&amp;#x27;s lobbying and leaked draft bill tell a different story.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple’s improving Siri AI responses through licensing deals with several news publishers</title>
-      <link>https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc</guid>
-      <pubDate>Mon, 30 Nov 2026 15:15:41 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Following companies like Meta, Anthropic, and OpenAI, today Apple also announced &amp;quot;commercial partnerships&amp;quot; with several news publishers with the goal of expanding Siri AI&amp;#x27;s ability to respond with &amp;quot;accurate, up-to-date information from the web.&amp;quot; Through these new agreements, Siri AI responses can include &amp;quot;past and real-time reporting&amp;quot; licensed from news publications around the world that […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic’s CEO is still calling for someone to put the brakes on AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:04 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a &amp;quot;speed limit&amp;quot; on using AI to develop next-gen models. […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Now Jensen Huang says Nvidia will get tough on AI export controls</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</guid>
-      <pubDate>Mon, 30 Nov 2026 15:03:11 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Nvidia CEO Jensen Huang has announced plans for the company to &amp;quot;enhance&amp;quot; the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AutoFA: Towards Targeted AI Improvement</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Greater Zurich: A frontier lab for physical AI</title>
-      <link>https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Edge AI in wonderland</title>
-      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
-      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI learns from us. How can we learn from AI?</title>
-      <link>https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Netomi unlocks the agentic web for the enterprise</title>
-      <link>https://openai.com/business/customer-stories/netomi-2026</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/netomi-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
