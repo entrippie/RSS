@@ -5,9 +5,139 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:11:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:40:54 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Datasette JSON API (Datasette Advent Day 8)</title>
+      <link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:58:28 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account&amp;#x27;s permissions. Tags: json , youtube , datasette&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
+      <link>https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:54:44 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A whole list of reasons killed the merger. Even so, these companies will continue to get closer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
+      <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can&amp;#x27;t understand. It is calling for immediate regulation of AI labs building dangerous models.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Earshot: speech to text that stays on your device</title>
+      <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/earshot/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:38:00 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Global models, local rivers: our flood forecasting pilot with the WMO</title>
+      <link>https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</link>
+      <guid isPermaLink="true">https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:34:04 +0000</pubDate>
+      <dc:creator>Google Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Climate &amp;amp; Sustainability&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</guid>
+      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it&amp;#x27;s updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+      <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:32:13 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;“When you imagine an employee joining a company or a business, they understand the company&amp;#x27;s mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that&amp;#x27;s a huge missing link within agents today”&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+      <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:08:46 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;For those who can&amp;#x27;t help comparing the Nvidia scandal to the Enron scandal of yesteryear, there&amp;#x27;s an interesting intersection between the two companies.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
+      <link>https://huggingface.co/blog/allenai/specter3</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/allenai/specter3</guid>
+      <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Research labs</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+      <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:45:07 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DOJ links Megaspeed to alleged Nvidia chip smuggling</title>
+      <link>https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj</guid>
+      <pubDate>Tue, 08 Dec 2026 19:40:46 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia&amp;#x27;s powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan &amp;quot;Wally&amp;quot; Liaw, […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/anthropic/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:25 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it</title>
+      <link>https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety</guid>
+      <pubDate>Tue, 08 Dec 2026 18:21:20 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: &amp;quot;Humanity has lost control, collectively, over the AI we have created.&amp;quot; The response, he said, should be swift legislative action as Congress&amp;#x27; balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
       <link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link>
@@ -37,6 +167,16 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Canva is hoping to attract more users with its Cora assistant after growth slowdown&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.&lt;/p&gt;</description>
     </item>
     <item>
       <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
@@ -137,6 +277,16 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The New York Times is suing Elon Musk&amp;#x27;s SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or &amp;quot;closely […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
+      <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Millennium expands access to OpenAI models and expertise</title>
@@ -2307,166 +2457,6 @@
       <category>Research labs</category>
       <source url="https://openai.com/news/rss.xml">OpenAI</source>
       <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
-      <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-      <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
-      <pubDate>Wed, 02 Dec 2026 01:05:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How GoDaddy brings OpenAI Daybreak into everyday security work</title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <guid isPermaLink="true">https://openai.com/business/customer-stories/godaddy</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Voice Code Bench joins the Open ASR Leaderboard</title>
-      <link>https://huggingface.co/blog/voice-code-bench</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/voice-code-bench</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
-      <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:59:01 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven&amp;#x27;t done a great job in explaining. I&amp;#x27;ve decided to fix that this December through an advent calendar format: every day up to Christmas I&amp;#x27;ll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The unfolding Jensen Huang scandal: a timeline</title>
-      <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:45:58 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Our updated timeline of what&amp;#x27;s occurred since Nvidia co-founder and CEO Jensen Huang&amp;#x27;s resignation and reinstatement.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>You can now use Claude by talking to your Apple Watch</title>
-      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:25:16 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette 1.0a46</title>
-      <link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette-2/</guid>
-      <pubDate>Tue, 01 Dec 2026 23:08:10 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I&amp;#x27;m planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google will allow you to opt out of AI training without losing your search history</title>
-      <link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</guid>
-      <pubDate>Tue, 01 Dec 2026 22:15:33 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&amp;#x27;s a reversal of a policy change from earlier this year, which required you to switch off the &amp;quot;Search Services History&amp;quot; option to block AI […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ty 1.0</title>
-      <link>https://simonwillison.net/2026/Dec/1/ty/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:53:09 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ty 1.0 Astral&amp;#x27;s fast type checker for Python has hit 1.0, and they now &amp;quot;recommend it for production use&amp;quot;. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SpaceX and Nvidia revealed the chip configuration for Elon Musk&amp;#x27;s future Starmind constellation.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
-      <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Forty-two state attorneys general are trying to block Character.AI&amp;#x27;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&amp;#x27;s privacy policy.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic seemed poised to end privacy — then its research dropped</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</guid>
-      <pubDate>Tue, 01 Dec 2026 21:07:43 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;For days, the AI world&amp;#x27;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>There’s a lot of open-source robotics data all of a sudden</title>
-      <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:50:04 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;One nugget of data stood out from Hugging Face&amp;#x27;s semi-annual State of Open Source report: a giant rise in people sharing data from their robots.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AT Protocol: The Spaces Public Beta is Now Live</title>
-      <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:48:54 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google reportedly plans to ‘fundamentally shift’ Search with AI</title>
-      <link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</guid>
-      <pubDate>Tue, 01 Dec 2026 20:45:10 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google plans to turn Search into a &amp;quot;personal knowledge agent&amp;quot; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to &amp;quot;fundamentally shift the perception of Google Search […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:16:23 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
