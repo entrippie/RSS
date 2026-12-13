@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:18:02 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
+      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</guid>
+      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &amp;quot;Sign in with Bluesky&amp;quot;, or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-auth-atproto 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</guid>
+      <pubDate>Sat, 12 Dec 2026 23:35:39 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&amp;#x27;s advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Google may have paused its work with data labeling startup Mercor</title>
       <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
@@ -2897,36 +2917,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It&amp;#x27;s also launching a new likeness detection tool for flagging AI imitators that steal artists&amp;#x27; voices. YouTube already had likeness detection for videos, […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent&amp;#x27;s integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data.…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-llm 0.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
-      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</guid>
-      <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir&amp;#x27;s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
