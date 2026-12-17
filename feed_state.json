@@ -1,5 +1,14 @@
 [
  {
+  "title": "These 10 charts show what changed in AI in 2026",
+  "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+  "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+  "source": "MIT Technology Review",
+  "section": "News",
+  "source_feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+  "ts": 1797500409
+ },
+ {
   "title": "Zero Entropy Speculative Decoding",
   "link": "https://arxiv.org/abs/2612.25280",
   "summary": "In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the target model can be large, the distribution is unpredictable, and therefore speculation is statistically challenging. However, by fixing the random bits used for…",
@@ -295,6 +304,15 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1797466918
+ },
+ {
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "link": "https://openai.com/business/customer-stories/perfectted",
+  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+  "source": "OpenAI",
+  "section": "Research labs",
+  "source_feed": "https://openai.com/news/rss.xml",
+  "ts": 1797465600
  },
  {
   "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -2671,41 +2689,5 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1796907600
- },
- {
-  "title": "Additional privacy information for Australian users",
-  "link": "https://openai.com/policies/au-privacy-information",
-  "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-  "source": "OpenAI",
-  "section": "Research labs",
-  "source_feed": "https://openai.com/news/rss.xml",
-  "ts": 1796904000
- },
- {
-  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-  "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-  "summary": "",
-  "source": "Hugging Face",
-  "section": "Research labs",
-  "source_feed": "https://huggingface.co/blog/feed.xml",
-  "ts": 1796894288
- },
- {
-  "title": "Reconstructing molecular structures with AI",
-  "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-  "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-  "source": "OpenAI",
-  "section": "Research labs",
-  "source_feed": "https://openai.com/news/rss.xml",
-  "ts": 1796889600
- },
- {
-  "title": "Quoting Claude Model 4",
-  "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-  "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain integer, because the grader will read it.…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1796888115
  }
 ]
