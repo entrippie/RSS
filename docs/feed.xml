@@ -5,9 +5,79 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:34:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:53:57 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
+      <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals/</guid>
+      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+      <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mathematical proof discovery with Gemini</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
+      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
+      <dc:creator>Google Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Algorithms &amp;amp; Theory&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
+      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:53:57 +0000</pubDate>
+      <dc:creator>Google Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Health &amp;amp; Bioscience&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI adds live video chat to ChatGPT</title>
+      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This means users can show ChatGPT what&amp;#x27;s around them through their phone camera to get answers based on what they&amp;#x27;re seeing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic says its Claude AI agents have generated &amp;quot;tens of thousands&amp;quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&amp;#x27;s &amp;quot;conjectures&amp;quot; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Quoting Hang Xu</title>
       <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
@@ -17,6 +87,26 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of &amp;#x27;builders&amp;#x27;. — Hang…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
     </item>
     <item>
       <title>llm-openai-via-codex 0.1a1</title>
@@ -377,6 +467,26 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Research labs</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>UK mountains in the Grand Canyon</title>
@@ -2887,136 +2997,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-6.3 Astra Presumably OpenAI&amp;#x27;s last flagship model of 2026? It looks like it&amp;#x27;s a really good one. OpenAI&amp;#x27;s self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost:…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-graphql 3.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/datasette-graphql/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:16:05 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</guid>
-      <pubDate>Fri, 11 Dec 2026 20:57:05 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SpaceX&amp;#x27;s Colossus data centers have been the target of lawsuits claiming they&amp;#x27;re noise nuisances. Maybe a wall will fix things?&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing GPT‑6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why dim software factories are the way forward</title>
-      <link>https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:23:07 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>10 years: From a landmark paper to one million AI eye screenings</title>
-      <link>https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</link>
-      <guid isPermaLink="true">https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:02 +0000</pubDate>
-      <dc:creator>Google Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Health &amp;amp; Bioscience&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SpaceX-inspired heat pump startup raises $320M to cool data centers</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:10:27 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sex, drugs, and security clearances: The trouble with nationalizing AI</title>
-      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</guid>
-      <pubDate>Fri, 11 Dec 2026 16:05:06 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Jensen Huang had another bad day in Congress</title>
-      <link>https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:27 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&amp;quot;I don&amp;#x27;t know if it&amp;#x27;s criminal activity or just incredible negligence,&amp;quot; Rep. Pat Fallon told reporters. &amp;quot;It&amp;#x27;s just nothing good.&amp;quot;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The minimalist phones are starting to figure it out</title>
-      <link>https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore</link>
-      <guid isPermaLink="true">https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I&amp;#x27;m in. Over time, Light has added some of those things to its phones; the Light Phone […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Easing power grid congestion</title>
-      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
-      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
-      <dc:creator>Google DeepMind</dc:creator>
-      <category>Research labs</category>
-      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
-      <description>&lt;p&gt;&lt;em&gt;Google DeepMind · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Meta’s Muse Charm is a little too cute</title>
-      <link>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</guid>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The Muse Charm lives up to its name: It is charming. But after using it for a week, I can&amp;#x27;t for the life of me tell you who it&amp;#x27;s for. I mean, I do know who it&amp;#x27;s for. It&amp;#x27;s for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn&amp;#x27;t […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Elizabeth Warren is sharpening her knives for the AI industry</title>
-      <link>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</guid>
-      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. &amp;quot;Companies and executives shouldn&amp;#x27;t be able to escape civil and criminal accountability for harms their AI models cause,&amp;quot; Warren said in a speech at […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
