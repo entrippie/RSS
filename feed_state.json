@@ -1,5 +1,23 @@
 [
  {
+  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1797713008
+ },
+ {
+  "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1797710757
+ },
+ {
   "title": "The year AI got better, and the backlash got worse",
   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
@@ -2725,50 +2743,5 @@
   "section": "Newsletters & blogs",
   "source_feed": "https://simonwillison.net/atom/everything/",
   "ts": 1797118539
- },
- {
-  "title": "Google may have paused its work with data labeling startup Mercor",
-  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-  "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797108656
- },
- {
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797102782
- },
- {
-  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-  "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797098400
- },
- {
-  "title": "OpenAI reportedly sees major revenue slowdown",
-  "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797096475
- },
- {
-  "title": "OpenAI’s new water and power numbers are missing the big picture",
-  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797096297
  }
 ]

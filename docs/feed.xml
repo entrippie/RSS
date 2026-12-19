@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:57:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:12:29 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic said, &amp;quot;We expect this approach to be unpopular.&amp;quot;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The year AI got better, and the backlash got worse</title>
       <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
@@ -3037,56 +3057,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&amp;#x27;s advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google may have paused its work with data labeling startup Mercor</title>
-      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</guid>
-      <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The news is ostensibly unrelated to accusations about Mercor&amp;#x27;s business in China.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Researchers derailed AI cyberattacks with video games</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</guid>
-      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI reportedly sees major revenue slowdown</title>
-      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</guid>
-      <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI reportedly missed most of its revenue targets in November.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s new water and power numbers are missing the big picture</title>
-      <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
-      <guid isPermaLink="true">https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</guid>
-      <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
