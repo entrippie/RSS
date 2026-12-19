@@ -1,5 +1,50 @@
 [
  {
+  "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1797637407
+ },
+ {
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1797635048
+ },
+ {
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1797633453
+ },
+ {
+  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+  "source": "TechCrunch",
+  "section": "News",
+  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+  "ts": 1797632384
+ },
+ {
+  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+  "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+  "summary": "Machine Intelligence",
+  "source": "Google Research",
+  "section": "Research labs",
+  "source_feed": "https://research.google/blog/rss/",
+  "ts": 1797631500
+ },
+ {
   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
   "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.…",
@@ -18,6 +63,24 @@
   "ts": 1797626906
  },
  {
+  "title": "datasette-import-from-url 0.1a1",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+  "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1797623911
+ },
+ {
+  "title": "datasette-open-data-search 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+  "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1797623686
+ },
+ {
   "title": "Mathematical proof discovery with Gemini",
   "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
   "summary": "Algorithms & Theory",
@@ -25,6 +88,15 @@
   "section": "Research labs",
   "source_feed": "https://research.google/blog/rss/",
   "ts": 1797622800
+ },
+ {
+  "title": "ijson-pyodide 3.6.0.post1",
+  "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1797615039
  },
  {
   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
@@ -43,6 +115,15 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1797609600
+ },
+ {
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1797608017
  },
  {
   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -429,6 +510,24 @@
   "source": "Hugging Face",
   "section": "Research labs",
   "source_feed": "https://huggingface.co/blog/feed.xml",
+  "ts": 1797552000
+ },
+ {
+  "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+  "source": "OpenAI",
+  "section": "Research labs",
+  "source_feed": "https://openai.com/news/rss.xml",
+  "ts": 1797552000
+ },
+ {
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "link": "https://openai.com/business/customer-stories/qodo",
+  "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+  "source": "OpenAI",
+  "section": "Research labs",
+  "source_feed": "https://openai.com/news/rss.xml",
   "ts": 1797552000
  },
  {
@@ -2653,41 +2752,5 @@
   "section": "News",
   "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
   "ts": 1797076800
- },
- {
-  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-  "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-  "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797034281
- },
- {
-  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-  "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-  "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797033155
- },
- {
-  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797030785
- },
- {
-  "title": "GPT-6.3 Astra",
-  "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-  "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost:…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797028241
  }
 ]

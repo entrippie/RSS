@@ -5,9 +5,59 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:53:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:01:06 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+      <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Andreessen Horowitz&amp;#x27;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&amp;#x27;t scare him.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ChatGPT’s Skydive voice control is now on Windows</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</guid>
+      <pubDate>Fri, 18 Dec 2026 23:04:08 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&amp;#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
+      <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
+      <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &amp;quot;reverse acquihires&amp;quot; saying that the deals still need to be reported […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
+      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:05:00 +0000</pubDate>
+      <dc:creator>Google Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://research.google/blog/rss/">Google Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Machine Intelligence&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
       <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
@@ -29,6 +79,26 @@
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.&lt;/p&gt;</description>
     </item>
     <item>
+      <title>datasette-import-from-url 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today&amp;#x27;s advent video . Tags: datasette&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-open-data-search 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today&amp;#x27;s advent video . Tags: datasette&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Mathematical proof discovery with Gemini</title>
       <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
       <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
@@ -37,6 +107,16 @@
       <category>Research labs</category>
       <source url="https://research.google/blog/rss/">Google Research</source>
       <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Algorithms &amp;amp; Theory&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ijson-pyodide 3.6.0.post1</title>
+      <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/ijson-pyodide/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn&amp;#x27;t yet have a WebAssembly/Pyodide wheel on PyPI, so I&amp;#x27;ve published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ &amp;quot;ijson; sys_platform != &amp;#x27;emscripten&amp;#x27;&amp;quot;, &amp;quot;ijson-pyodide; sys_platform == &amp;#x27;emscripten&amp;#x27;&amp;quot;, ] Now that…&lt;/p&gt;</description>
     </item>
     <item>
       <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
@@ -57,6 +137,16 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This means users can show ChatGPT what&amp;#x27;s around them through their phone camera to get answers based on what they&amp;#x27;re seeing.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-unsafe-root-for-all 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here&amp;#x27;s the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { &amp;quot;id&amp;quot; : &amp;quot;root&amp;quot; } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
@@ -487,6 +577,26 @@
       <category>Research labs</category>
       <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
       <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://openai.com/business/customer-stories/qodo</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/qodo</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.&lt;/p&gt;</description>
     </item>
     <item>
       <title>UK mountains in the Grand Canyon</title>
@@ -2957,46 +3067,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Most of this year&amp;#x27;s bigger AI &amp;quot;films&amp;quot; like Odysseus: The Fall have just been pale imitations of studio blockbusters. They&amp;#x27;ve been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Zoox co-founder’s newest project is a shape-shifting delivery robot</title>
-      <link>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:11:21 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Hyprlabs, the company co-founded by Tim Kentley-Klay, says it&amp;#x27;s committed to a business model that eliminates delivery fees for customers.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
-      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
-      <pubDate>Fri, 11 Dec 2026 23:13:05 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Now Google&amp;#x27;s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it&amp;#x27;s only supported by a few companies currently, including […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra</title>
-      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
-      <pubDate>Fri, 11 Dec 2026 22:30:41 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-6.3 Astra Presumably OpenAI&amp;#x27;s last flagship model of 2026? It looks like it&amp;#x27;s a really good one. OpenAI&amp;#x27;s self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost:…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
