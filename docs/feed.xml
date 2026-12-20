@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:52:02 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
+      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/datasette-io/</guid>
+      <pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
       <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
@@ -3037,26 +3057,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
-      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</guid>
-      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &amp;quot;Sign in with Bluesky&amp;quot;, or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-auth-atproto 0.1</title>
-      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</guid>
-      <pubDate>Sat, 12 Dec 2026 23:35:39 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&amp;#x27;s advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
