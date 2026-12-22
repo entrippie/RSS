@@ -5,9 +5,179 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:27:42 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Quoting Artificial Analysis</title>
+      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis/</guid>
+      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
+      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&amp;#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic&amp;#x27;s recent…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nvidia scandal propels Congress to crack down on chip exports</title>
+      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</guid>
+      <pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Congress has sent three chip export control bills to President Donald Trump&amp;#x27;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
+      <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI is loosening restrictions on its models for cybersecurity pros</title>
+      <link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hardening Neural Networks for Space</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
+      <guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</guid>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
+      <dc:creator>Berkeley AI Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Learning Continually from Inference Compute</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
+      <guid isPermaLink="true">https://bair.berkeley.edu/blog/2026/12/21/population-serving/</guid>
+      <pubDate>Mon, 21 Dec 2026 20:54:00 +0000</pubDate>
+      <dc:creator>Berkeley AI Research</dc:creator>
+      <category>Research labs</category>
+      <source url="https://bair.berkeley.edu/blog/feed.xml">Berkeley AI Research</source>
+      <description>&lt;p&gt;&lt;em&gt;Berkeley AI Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \(\theta_t\) to create a population of \(N\) perturbations and serve users a population of models instead of a single model, (2) each perturbation…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Datasette Files (Datasette Advent Day 21)</title>
+      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/datasette-files/</guid>
+      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
+      <link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</guid>
+      <pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The company says the since-deleted Google Cloud post was framed too broadly and didn&amp;#x27;t reflect its Search team&amp;#x27;s official guidance.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic releases new Sonnet and Opus models with enhanced 3D skills</title>
+      <link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Pricing will remain the same for both models.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why biologists sense an AI reckoning ahead</title>
+      <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:26:41 +0000</pubDate>
+      <dc:creator>MIT Technology Review</dc:creator>
+      <category>News</category>
+      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
+      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic debuts new models with controversial restrictions on AI research</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as &amp;quot;smarter models for everyday coding and professional work.&amp;quot; But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Another AI employee leaves Google over frontier pacing concerns</title>
+      <link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Research labs</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</title>
+      <link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <dc:creator>Hugging Face</dc:creator>
+      <category>Research labs</category>
+      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
+      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI</title>
+      <link>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</link>
+      <guid isPermaLink="true">https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
       <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link>
@@ -397,6 +567,16 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>OpenAI</dc:creator>
+      <category>Research labs</category>
+      <source url="https://openai.com/news/rss.xml">OpenAI</source>
+      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Web Component (Datasette Advent Day 20)</title>
@@ -2877,226 +3057,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Still, Oracle&amp;#x27;s remaining performance obligations illustrate the gap between capital expenditures and revenue.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-      <link>https://huggingface.co/blog/diffusersjs</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/diffusersjs</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
-      <link>https://huggingface.co/blog/phonon-small</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</title>
-      <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/refactoring-tables/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:52:55 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Refactoring tables in Datasette with &amp;quot;extract columns&amp;quot; (Datasette Advent Day 14) Today&amp;#x27;s demo is a feature that I just landed but have not yet released in an alpha - &amp;quot;extract columns&amp;quot; ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I&amp;#x27;m evolving Datasette to add more features for…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quoting Sarah Drasner</title>
-      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don&amp;#x27;t need a Google-sized platform team to care anymore. If you&amp;#x27;re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>sqlite-utils 4.4</title>
-      <link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sqlite-utils/</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:58 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-      <pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
-      <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</guid>
-      <pubDate>Mon, 14 Dec 2026 20:41:52 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Perplexity&amp;#x27;s pivot to enterprise AI is working.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
-      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</guid>
-      <pubDate>Mon, 14 Dec 2026 19:38:11 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Skydive allows you to control your computer by speaking to OpenAI&amp;#x27;s models directly.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
-      <link>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</guid>
-      <pubDate>Mon, 14 Dec 2026 19:32:28 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI claims ChatGPT will use your computer faster than you can with Skydive</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</guid>
-      <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI is rolling out a big upgrade to ChatGPT&amp;#x27;s macOS desktop app, saying it can now control your computer to get things done &amp;quot;in a fraction of the time it would take a human.&amp;quot; It&amp;#x27;s calling the speedier interface Skydive, and it operates using OpenAI&amp;#x27;s new GPT-6.1 Terra model, allowing it to click through apps, […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple’s iOS 27.3 update expands Siri AI</title>
-      <link>https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability</guid>
-      <pubDate>Mon, 14 Dec 2026 18:32:19 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It&amp;#x27;s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple is delaying Siri Recap and Live Rewind</title>
-      <link>https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind</link>
-      <guid isPermaLink="true">https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind</guid>
-      <pubDate>Mon, 14 Dec 2026 18:16:12 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple is delaying Siri Recap and Live Rewind, two features that would&amp;#x27;ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. &amp;quot;We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,&amp;quot; Apple spokesperson […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The AI clone economy</title>
-      <link>https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</guid>
-      <pubDate>Mon, 14 Dec 2026 18:07:49 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Meet Skydive</title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is insurance the answer?</title>
-      <link>https://openai.com/index/is-insurance-the-answer</link>
-      <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri</title>
-      <link>https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview</guid>
-      <pubDate>Mon, 14 Dec 2026 17:37:01 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;If you ask John Ternus, Apple isn&amp;#x27;t &amp;quot;passive&amp;quot; on AI - it just doesn&amp;#x27;t want to &amp;quot;ship technology for technology&amp;#x27;s sake.&amp;quot; Apple&amp;#x27;s sluggish roll-out of its AI features was one of the biggest problems facing Apple&amp;#x27;s new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Small model edits can remove AI refusal behavior, but a training-based defense persists</title>
-      <link>https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</link>
-      <guid isPermaLink="true">https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:01:03 +0000</pubDate>
-      <dc:creator>Microsoft Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://www.microsoft.com/en-us/research/feed/">Microsoft Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Microsoft Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini AI is getting a Muse-like agentic makeover</title>
-      <link>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1055733/google-gemini-ai-agent</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta&amp;#x27;s Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google&amp;#x27;s AI Ultra plan, and […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kara raises $8.2M to cool AI chips with lab-grown diamonds</title>
-      <link>https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google’s new Gemini agent takes on Muse and Instinct</title>
-      <link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Publishers say Meta planned book-scanning operation to train AI on millions of titles</title>
-      <link>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</guid>
-      <pubDate>Mon, 14 Dec 2026 15:27:04 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out &amp;quot;Project Vellum,&amp;quot; an operation that at […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
