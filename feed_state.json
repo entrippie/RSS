@@ -1,5 +1,311 @@
 [
  {
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798029000
+ },
+ {
+  "title": "No human in the loop",
+  "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+  "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798027200
+ },
+ {
+  "title": "This $99 phone has a vibe-codable OS",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798022396
+ },
+ {
+  "title": "Quoting Boris Cherny",
+  "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months…",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1798021787
+ },
+ {
+  "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction",
+  "link": "https://arxiv.org/abs/2612.35532",
+  "summary": "Representation learning can compress complex clinical records into a single patient embedding for downstream tasks such as mortality prediction. The problem is that the learned features have no obvious clinical meaning, making it difficult for clinicians to tell why a model predicts high or low risk for an individual patient. We extend this approach by organising pre-operative data into eight…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Rethinking World Models: Turning Intermediate Results into Premises",
+  "link": "https://arxiv.org/abs/2612.35533",
+  "summary": "We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+  "link": "https://arxiv.org/abs/2612.35534",
+  "summary": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and so can the test that validated it. We introduce TiaoQi, a benchmark on Chinese…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+  "link": "https://arxiv.org/abs/2612.35575",
+  "summary": "LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential resources for evaluating research agents, but converting these resources into executable tasks remains challenging, as research…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
+  "link": "https://arxiv.org/abs/2612.35577",
+  "summary": "Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+  "link": "https://arxiv.org/abs/2612.35662",
+  "summary": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Building Activity Representations with Pascal-Coded Signatures",
+  "link": "https://arxiv.org/abs/2612.35675",
+  "summary": "Activity recordings combine static postures that persist across a window, transient movements distinguished by the ordering and spacing of displacements, and periodic motions concentrated in characteristic frequency bands. When such sequences are represented by path signatures for a linear readout, we ask what each discrete increment should represent and how to expose spacing across time steps or…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch",
+  "link": "https://arxiv.org/abs/2612.35687",
+  "summary": "Machine learning workloads frequently encounter variable sequence lengths, batch sizes, and image resolutions. While PyTorch's torch.compile supports these dynamic shapes through symbolic dimensions, TorchInductor often generates more kernels than it does for equivalent static shapes, increasing memory traffic and kernel launch overhead. We traced these missed fusions and organized our fixes into…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows",
+  "link": "https://arxiv.org/abs/2612.35692",
+  "summary": "Variational Auto-Encoders are trained to reconstruct inputs accurately from latents and to match the latent distribution to a desired prior (typically standard Gaussian). Due to the tradeoff between reconstruction and prior regularization in ELBO-based training, the latent distribution is far from the desired prior, which can result in poor generative quality. Motivated by the problem of shaping…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Learning to Warm-Start the Network Pricing Problem",
+  "link": "https://arxiv.org/abs/2612.35705",
+  "summary": "The Network Pricing Problem (NPP) is a bilevel problem in which a leader sets tolls on some arcs of a network and users respond by taking shortest paths. Exact mixed-integer linear programming (MILP) formulations become slow on large networks, and local search depends strongly on where it starts. Because operators often solve similar NPP instances repeatedly, we propose to learn good starting…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798002000
+ },
+ {
+  "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+  "link": "https://arxiv.org/abs/2612.35591",
+  "summary": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+  "link": "https://arxiv.org/abs/2612.35695",
+  "summary": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+  "link": "https://arxiv.org/abs/2612.35709",
+  "summary": "Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+  "link": "https://arxiv.org/abs/2612.35713",
+  "summary": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash,…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+  "link": "https://arxiv.org/abs/2612.35728",
+  "summary": "LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+  "link": "https://arxiv.org/abs/2612.35735",
+  "summary": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+  "link": "https://arxiv.org/abs/2612.35740",
+  "summary": "Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit feature map embeds it, and the resulting fidelity kernel is used in a one-class support vector…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+  "link": "https://arxiv.org/abs/2612.35756",
+  "summary": "Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+  "link": "https://arxiv.org/abs/2612.35766",
+  "summary": "Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language. Language models for several Indonesian regional languages already hold this knowledge, learned from Latin-script text corpora, yet to the best of our knowledge they have not…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+  "link": "https://arxiv.org/abs/2612.35807",
+  "summary": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798002000
+ },
+ {
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "link": "https://arxiv.org/abs/2612.35593",
+  "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "What the Weights Say and What the Model Knows",
+  "link": "https://arxiv.org/abs/2612.35664",
+  "summary": "A hypernetwork can compile a document into a low-rank adapter on a frozen language model. We measure what that adapter stores, in the weights and in the answers, on the same controlled documents. Cosine similarity in the adapter ranks a one-fact edit as closer to the original than a paraphrase of the same facts. The probability that the paraphrase is closer is 0.000 for a shared-basis core and…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+  "link": "https://arxiv.org/abs/2612.35696",
+  "summary": "Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised fine-tuning (SFT) substantially improves…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior",
+  "link": "https://arxiv.org/abs/2612.35721",
+  "summary": "Language models refuse harmful requests less often in lower-resource languages, but a refusal rate hides what the model does instead. We pose the same 404 harmful requests in English and Hindi to Qwen3-8B and Llama-3.1-8B-Instruct and grade each reply as compliance, explicit refusal, soft refusal (hedging or redirecting without declining), or broken (incoherent). Explicit refusal falls by 32.2…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+  "link": "https://arxiv.org/abs/2612.35723",
+  "summary": "Evaluating patient-safety incident reports requires clinical reviewers to search electronic health records that often contain hundreds, and occasionally thousands, of free-text notes. While our earlier concept-search system relied on manually engineered vocabularies and deterministic rules that do not scale to open-ended review, this preliminary study evaluates whether a concise behavioral prompt…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection",
+  "link": "https://arxiv.org/abs/2612.35741",
+  "summary": "While prior work has produced effective models for detecting cyberbullying content, less attention has been given to identifying the distinct roles: bully, bully assistant, victim, victim defender, and passive bystander. In addition, existing cyberbullying role taxonomies overlook a crucial behavioral distinction: whether victims and defenders themselves respond aggressively or non-aggressively.…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Just-in-Time Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.35758",
+  "summary": "Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model. State-of-the-art draft models are trained offline for a specific target model. In this work, we introduce just-in-time speculative decoding, a novel approach to accelerate generation where the draft model…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+  "link": "https://arxiv.org/abs/2612.35764",
+  "summary": "Products that deploy conversational AI for or around minors face a maintenance gap: youth language, trends, and probing behavior can shift quickly, while retraining, blocklists, and hand-tuned guardrails update over weeks to months. We present a human-supervised framework that semi-automates the maintenance of guardrail policy text, applied here to a proxy for under-18 suicide and self-harm…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+  "link": "https://arxiv.org/abs/2612.35787",
+  "summary": "Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake? We insert errors into chat histories whose system prompt determines every correct answer, and measure the exact probability of the next answer in open-weight models of up to 72B parameters. In most models, the same wrong content is followed far more as an…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
+  "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
+  "link": "https://arxiv.org/abs/2612.35812",
+  "summary": "Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific training data. Addressing training data disparities, a body of recent work utilizes frontier multilingual LLMs (\\textit{teachers}) as generators of synthetic data for language- and task-specific…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798002000
+ },
+ {
   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces…",
@@ -2329,59 +2635,5 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1797429600
- },
- {
-  "title": "Modernizing enterprise infrastructure for AI",
-  "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-  "source": "MIT Technology Review",
-  "section": "News",
-  "source_feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-  "ts": 1797427800
- },
- {
-  "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-  "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797426786
- },
- {
-  "title": "Making data security an advantage in the AI era",
-  "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-  "source": "MIT Technology Review",
-  "section": "News",
-  "source_feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-  "ts": 1797426000
- },
- {
-  "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-  "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797426000
- },
- {
-  "title": "Hugging Face Memo Series",
-  "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-  "summary": "",
-  "source": "Hugging Face",
-  "section": "Research labs",
-  "source_feed": "https://huggingface.co/blog/feed.xml",
-  "ts": 1797423644
- },
- {
-  "title": "AI shopping is glitchy, messy, and maybe great for business",
-  "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797422400
  }
 ]
