@@ -5,9 +5,49 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:43:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:47:48 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&amp;#x27;t help but delight in their prioritization of art and companionship over work and capital.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &amp;quot;rebirth&amp;quot; for the poorly received hardware. OS3 - which it calls an &amp;quot;agentic operating system&amp;quot; - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why tech made us feel insane this year</title>
+      <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</guid>
+      <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Popular to-do app Things now works with ChatGPT and Claude</title>
+      <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
@@ -2647,166 +2687,6 @@
       <category>Research labs</category>
       <source url="https://openai.com/news/rss.xml">OpenAI</source>
       <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>UK mountains in the Grand Canyon</title>
-      <link>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:32:19 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
-      <link>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Congress found a guy they’re madder at than Jensen Huang</title>
-      <link>https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing</guid>
-      <pubDate>Thu, 17 Dec 2026 21:56:23 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with &amp;quot;LFG&amp;quot; energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-paper/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:14:21 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today&amp;#x27;s Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mercor acknowledges customers paused projects after security incident</title>
-      <link>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</guid>
-      <pubDate>Thu, 17 Dec 2026 20:58:38 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The Mercor CEO addressed allegations over the startup&amp;#x27;s China business after an anonymous account claiming to work for a competitor retracted its claims.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lutnick stands by embattled Nvidia CEO Jensen Huang</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/</guid>
-      <pubDate>Thu, 17 Dec 2026 20:52:29 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&amp;quot;You realize how crazy this is,&amp;quot; one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</guid>
-      <pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Small pipes could be a big business—if Autofac can automate it</title>
-      <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</guid>
-      <pubDate>Thu, 17 Dec 2026 19:30:32 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</guid>
-      <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI&amp;#x27;s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mistral takes aim at China’s open AI dominance with two new models</title>
-      <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>You can use Claude to dictate text in other apps and websites now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</guid>
-      <pubDate>Thu, 17 Dec 2026 18:12:25 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude&amp;#x27;s settings, you can click a text field in […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lovable now lets you vibe-code native iOS and Android apps</title>
-      <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</guid>
-      <pubDate>Thu, 17 Dec 2026 18:09:35 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple&amp;#x27;s and Google&amp;#x27;s app stores.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-      <dc:creator>Hugging Face</dc:creator>
-      <category>Research labs</category>
-      <source url="https://huggingface.co/blog/feed.xml">Hugging Face</source>
-      <description>&lt;p&gt;&lt;em&gt;Hugging Face · Research labs&lt;/em&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Global post-election report</title>
-      <link>https://openai.com/index/global-post-election-report</link>
-      <guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
-      <link>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</link>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
