@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 05:52:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:37:04 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jensen Huang and the dark side of the founder myth</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</guid>
+      <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It&amp;#x27;s on PyPI and you can try it in…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
       <link>https://arxiv.org/abs/2612.39772</link>
@@ -2547,66 +2567,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here&amp;#x27;s the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { &amp;quot;id&amp;quot; : &amp;quot;root&amp;quot; } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic says its Claude AI agents have generated &amp;quot;tens of thousands&amp;quot; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&amp;#x27;s &amp;quot;conjectures&amp;quot; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quoting Hang Xu</title>
-      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
-      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of &amp;#x27;builders&amp;#x27;. — Hang…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <dc:creator>OpenAI</dc:creator>
-      <category>Research labs</category>
-      <source url="https://openai.com/news/rss.xml">OpenAI</source>
-      <description>&lt;p&gt;&lt;em&gt;OpenAI · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>llm-openai-via-codex 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</guid>
-      <pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
