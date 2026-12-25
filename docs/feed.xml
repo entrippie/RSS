@@ -5,9 +5,19 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:37:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:48:04 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pelican brass band Christmas carols</title>
+      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/pelican-brass-band/</guid>
+      <pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&amp;#x27;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Jensen Huang and the dark side of the founder myth</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</link>
@@ -2447,126 +2457,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&amp;#x27;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
-      <link>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</link>
-      <guid isPermaLink="true">https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</guid>
-      <pubDate>Fri, 18 Dec 2026 22:37:33 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &amp;quot;reverse acquihires&amp;quot; saying that the deals still need to be reported […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</guid>
-      <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
-      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
-      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</guid>
-      <pubDate>Fri, 18 Dec 2026 22:05:00 +0000</pubDate>
-      <dc:creator>Google Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Machine Intelligence&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
-      <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals/</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-import-from-url 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</guid>
-      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today&amp;#x27;s advent video . Tags: datasette&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-open-data-search 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</guid>
-      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today&amp;#x27;s advent video . Tags: datasette&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mathematical proof discovery with Gemini</title>
-      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini/</guid>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
-      <dc:creator>Google Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Algorithms &amp;amp; Theory&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ijson-pyodide 3.6.0.post1</title>
-      <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/ijson-pyodide/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn&amp;#x27;t yet have a WebAssembly/Pyodide wheel on PyPI, so I&amp;#x27;ve published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ &amp;quot;ijson; sys_platform != &amp;#x27;emscripten&amp;#x27;&amp;quot;, &amp;quot;ijson-pyodide; sys_platform == &amp;#x27;emscripten&amp;#x27;&amp;quot;, ] Now that…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:57 +0000</pubDate>
-      <dc:creator>Google Research</dc:creator>
-      <category>Research labs</category>
-      <source url="https://research.google/blog/rss/">Google Research</source>
-      <description>&lt;p&gt;&lt;em&gt;Google Research · Research labs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Health &amp;amp; Bioscience&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI adds live video chat to ChatGPT</title>
-      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This means users can show ChatGPT what&amp;#x27;s around them through their phone camera to get answers based on what they&amp;#x27;re seeing.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>datasette-unsafe-root-for-all 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here&amp;#x27;s the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { &amp;quot;id&amp;quot; : &amp;quot;root&amp;quot; } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

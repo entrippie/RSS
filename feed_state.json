@@ -1,5 +1,14 @@
 [
  {
+  "title": "Pelican brass band Christmas carols",
+  "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+  "source": "Simon Willison",
+  "section": "Newsletters & blogs",
+  "source_feed": "https://simonwillison.net/atom/everything/",
+  "ts": 1798213533
+ },
+ {
   "title": "Jensen Huang and the dark side of the founder myth",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
@@ -2194,113 +2203,5 @@
   "section": "News",
   "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
   "ts": 1797635048
- },
- {
-  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-  "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-  "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797633453
- },
- {
-  "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-  "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-  "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797632384
- },
- {
-  "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-  "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-  "summary": "Machine Intelligence",
-  "source": "Google Research",
-  "section": "Research labs",
-  "source_feed": "https://research.google/blog/rss/",
-  "ts": 1797631500
- },
- {
-  "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-  "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-  "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports.…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797629460
- },
- {
-  "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-  "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-  "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797626906
- },
- {
-  "title": "datasette-import-from-url 0.1a1",
-  "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-  "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797623911
- },
- {
-  "title": "datasette-open-data-search 0.1a0",
-  "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-  "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797623686
- },
- {
-  "title": "Mathematical proof discovery with Gemini",
-  "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-  "summary": "Algorithms & Theory",
-  "source": "Google Research",
-  "section": "Research labs",
-  "source_feed": "https://research.google/blog/rss/",
-  "ts": 1797622800
- },
- {
-  "title": "ijson-pyodide 3.6.0.post1",
-  "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-  "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797615039
- },
- {
-  "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-  "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-  "summary": "Health & Bioscience",
-  "source": "Google Research",
-  "section": "Research labs",
-  "source_feed": "https://research.google/blog/rss/",
-  "ts": 1797612837
- },
- {
-  "title": "OpenAI adds live video chat to ChatGPT",
-  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-  "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797609600
- },
- {
-  "title": "datasette-unsafe-root-for-all 0.1a0",
-  "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-  "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…",
-  "source": "Simon Willison",
-  "section": "Newsletters & blogs",
-  "source_feed": "https://simonwillison.net/atom/everything/",
-  "ts": 1797608017
  }
 ]
