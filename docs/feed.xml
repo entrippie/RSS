@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:53:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:43:26 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Quoting Sholto Douglas, Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
@@ -57,6 +77,16 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It&amp;#x27;s on PyPI and you can try it in…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>datasette-sparklines 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/datasette-sparklines/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette&lt;/p&gt;</description>
     </item>
     <item>
       <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
@@ -2397,56 +2427,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Anthropic said, &amp;quot;We expect this approach to be unpopular.&amp;quot;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The year AI got better, and the backlash got worse</title>
-      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-      <guid isPermaLink="true">https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Of course AI can’t make GTA VI</title>
-      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-      <guid isPermaLink="true">https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</guid>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Our favorite Installer things of 2026</title>
-      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you&amp;#x27;re new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I&amp;#x27;ve been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
