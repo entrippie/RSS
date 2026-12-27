@@ -5,9 +5,39 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:04:25 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/git-repos-static/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&amp;#x27;s &amp;quot; dumb protocol &amp;quot;, which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Endings and Beginnings Armin Ronacher&amp;#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&amp;#x27;s a lot to think about in this one. I share Armin&amp;#x27;s concern that the people who have opted out of this new world are the people who&amp;#x27;s voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;My comment on You Can&amp;#x27;t Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
       <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
@@ -2397,16 +2427,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Martin Casado has gone so all-in on AI that he&amp;#x27;s building a persistent world inspired by Westworld, and he&amp;#x27;s turned his house over to Grokbot and letting it build a &amp;quot;Weird Science&amp;quot; home.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</guid>
-      <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI says it has solved one of mathematics&amp;#x27; most fiendish open problems, overcoming a challenge that has eluded some of the world&amp;#x27;s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
