@@ -5,9 +5,39 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:04:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:09:46 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Asia-Pacific ends 2026 on high cyber alert</title>
+      <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+      <dc:creator>TechCrunch</dc:creator>
+      <category>News</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
+      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+      <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+      <dc:creator>Google DeepMind</dc:creator>
+      <category>Research labs</category>
+      <source url="https://deepmind.google/blog/rss.xml">Google DeepMind</source>
+      <description>&lt;p&gt;&lt;em&gt;Google DeepMind · Research labs&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Publishing Git repos with a static site generator</title>
       <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
@@ -2387,46 +2417,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&amp;#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
-      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
-      <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&amp;quot;If it replaces human creativity, then there&amp;#x27;s a problem.&amp;quot;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>US Senate passes new chip export controls</title>
-      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
-      <pubDate>Sun, 20 Dec 2026 21:05:06 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The House could take up the bill on Monday.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
-      <dc:creator>TechCrunch</dc:creator>
-      <category>News</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
-      <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Martin Casado has gone so all-in on AI that he&amp;#x27;s building a persistent world inspired by Westworld, and he&amp;#x27;s turned his house over to Grokbot and letting it build a &amp;quot;Weird Science&amp;quot; home.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
