@@ -1,5 +1,311 @@
 [
  {
+  "title": "PlayStation has been training AI on your personal data for months",
+  "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798552634
+ },
+ {
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798549200
+ },
+ {
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798549200
+ },
+ {
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+  "source": "The Verge",
+  "section": "News",
+  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+  "ts": 1798542689
+ },
+ {
+  "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+  "link": "https://arxiv.org/abs/2612.41475",
+  "summary": "Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights.…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis",
+  "link": "https://arxiv.org/abs/2612.41513",
+  "summary": "Heterogeneous treatment effect estimation seeks to characterize how the effect of a treatment varies across individuals with different covariates, despite only one potential outcome being observed for each unit. Classical methods primarily target the conditional average treatment effect, providing a point estimate of treatment benefit. Generative modeling of p(Y | X,W) extends this view to…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations",
+  "link": "https://arxiv.org/abs/2612.41519",
+  "summary": "Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations by incorporating knowledge from other agents into the learning process. However, most existing approaches assume that demonstrations are collected from agents performing…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+  "link": "https://arxiv.org/abs/2612.41525",
+  "summary": "Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state-based control, however, this removes the physical semantics from imagined trajectories and makes physical state predictions unavailable for…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+  "link": "https://arxiv.org/abs/2612.41547",
+  "summary": "Networks with few-bit weights and activations are cheap to run but hard to train, because the derivative of rounding is zero almost everywhere. The standard remedy is the straight-through estimator (STE), a deliberate fiction in which the forward pass rounds and the backward pass ignores the rounding. Although the STE has trained one-bit language models, its steps do not follow the gradient of…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning",
+  "link": "https://arxiv.org/abs/2612.41557",
+  "summary": "Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from the start, more activations stay positive, a sign of preserved plasticity, but dormant units remain about as common. We remove them instead of…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices",
+  "link": "https://arxiv.org/abs/2612.41559",
+  "summary": "Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Challenge. The challenge gives up to 400 past quaternions at 100 Hz, and HeadPoseFormer uses only the latest 100 (1 s). We propose motion features…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+  "link": "https://arxiv.org/abs/2612.41589",
+  "summary": "Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the single layer that performs best on a small set of labeled validation tasks. Because labeled programs are costly, this choice is made from a few dozen…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners",
+  "link": "https://arxiv.org/abs/2612.41595",
+  "summary": "The usual standard error of K-fold cross-validation treats the n held-out losses as independent. They are not: losses in different folds are coupled through shared training points. When the effective number of parameters is proportional to n, this can change the variance at leading order. We compute the change. For smooth convex losses and isotropic Gaussian designs the excess variance is a…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging",
+  "link": "https://arxiv.org/abs/2612.41608",
+  "summary": "Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current policy. Some approaches such as DFT prioritize high-probability tokens within external data, while some approaches train on self-generated…",
+  "source": "arXiv cs.LG",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
+  "ts": 1798520400
+ },
+ {
+  "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+  "link": "https://arxiv.org/abs/2612.41482",
+  "summary": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy,…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "Penelope Chess: Two Paths to Victory",
+  "link": "https://arxiv.org/abs/2612.41516",
+  "summary": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+  "link": "https://arxiv.org/abs/2612.41536",
+  "summary": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+  "link": "https://arxiv.org/abs/2612.41541",
+  "summary": "In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+  "link": "https://arxiv.org/abs/2612.41563",
+  "summary": "Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD)…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "A Tractable Circuit Zoo",
+  "link": "https://arxiv.org/abs/2612.41599",
+  "summary": "Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+  "link": "https://arxiv.org/abs/2612.41603",
+  "summary": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech;…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+  "link": "https://arxiv.org/abs/2612.41617",
+  "summary": "Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+  "link": "https://arxiv.org/abs/2612.41627",
+  "summary": "Many scientific systems must choose what evidence to acquire before making a prediction. Most contextual-bandit and tool-routing methods compare candidate actions through a common task-level reward, which is insufficient when an action changes what can be validly predicted. In evidence-adaptive phylogenetics, an inference route determines not only cost and accuracy, but also which evolutionary…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+  "link": "https://arxiv.org/abs/2612.41642",
+  "summary": "Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise…",
+  "source": "arXiv cs.AI",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
+  "ts": 1798520400
+ },
+ {
+  "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+  "link": "https://arxiv.org/abs/2612.41478",
+  "summary": "Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source (Apple and Wispr), on 326 speakers reading the…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "Compositional Gender Associations in Language Models",
+  "link": "https://arxiv.org/abs/2612.41493",
+  "summary": "Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context. We introduce Midpoint-to-Contrast (M2C), which separates cue-conditioned association from additive effects shared by matched texts and predicts…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+  "link": "https://arxiv.org/abs/2612.41495",
+  "summary": "Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
+  "link": "https://arxiv.org/abs/2612.41526",
+  "summary": "Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicit. We present GeoMeter, a character-level classifier that learns a monotone phase coordinate and pools contextual features onto a fixed rhythmic grid. On 430,576 hemistichs labeled by Ganjoor, GeoMeter Large achieved 97.293% weighted F1 and 56.547%…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
+  "link": "https://arxiv.org/abs/2612.41561",
+  "summary": "We present TurkicLex, an open lexical knowledge graph for the Turkic languages. It combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual dictionaries and cognate lists. Words are joined across sources and scripts, and a small set of rules adds concept links and translations between Turkic languages. The graph has 1.90 million entries in 32 Turkic varieties and 4.91…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
+  "link": "https://arxiv.org/abs/2612.41598",
+  "summary": "Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may not. Demographics have been tested as predictors of this variability with mixed success, and cross-cultural studies further link offensiveness to annotators' moral values. We test whether annotators' profiles help LMs predict individual offensiveness judgments, evaluating four prompt conditions (no…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+  "link": "https://arxiv.org/abs/2612.41622",
+  "summary": "Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "When and Why Gating Helps Attention",
+  "link": "https://arxiv.org/abs/2612.41667",
+  "summary": "In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+  "link": "https://arxiv.org/abs/2612.41716",
+  "summary": "Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
+  "title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+  "link": "https://arxiv.org/abs/2612.41789",
+  "summary": "Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates…",
+  "source": "arXiv cs.CL",
+  "section": "arXiv papers",
+  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
+  "ts": 1798520400
+ },
+ {
   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -1357,329 +1663,5 @@
   "section": "News",
   "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
   "ts": 1797951600
- },
- {
-  "title": "Bringing real-time security oversight to AI agents",
-  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-  "source": "Google DeepMind",
-  "section": "Research labs",
-  "source_feed": "https://deepmind.google/blog/rss.xml",
-  "ts": 1797948166
- },
- {
-  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-  "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-  "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-  "source": "TechCrunch",
-  "section": "News",
-  "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-  "ts": 1797946398
- },
- {
-  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-  "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-  "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797946038
- },
- {
-  "title": "An update on OpenAI’s approach to safety cases",
-  "link": "https://openai.com/index/openai-safety-cases-update",
-  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-  "source": "OpenAI",
-  "section": "Research labs",
-  "source_feed": "https://openai.com/news/rss.xml",
-  "ts": 1797940800
- },
- {
-  "title": "Meta Muses can now talk to each other",
-  "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
-  "source": "The Verge",
-  "section": "News",
-  "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-  "ts": 1797936082
- },
- {
-  "title": "AI in science: 5 existential questions, answered",
-  "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-  "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-  "source": "MIT Technology Review",
-  "section": "News",
-  "source_feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-  "ts": 1797933600
- },
- {
-  "title": "Is Human Mathematics Learnable Because It Is Compressible?",
-  "link": "https://arxiv.org/abs/2612.31380",
-  "summary": "Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics, training about 12,000 networks, mostly small transformers, on synthetic tasks. (1) At fixed entropy, excess loss on flat controls is up to 34 times that on hierarchical corpora for small training sets. (2) In group word problems,…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
-  "link": "https://arxiv.org/abs/2612.31430",
-  "summary": "World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse dynamics, which infers the action from the initial and resulting states, and backward dynamics, which infers the initial state from the action and resulting state. These formulations capture different environment dynamics…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
-  "link": "https://arxiv.org/abs/2612.31462",
-  "summary": "We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires the algorithm to match the offline optimum whenever the predicted moves form an optimal solution. We prove that the optimal worst-case competitive ratio under exact consistency is $2k-1$, even for randomized algorithms. For…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
-  "link": "https://arxiv.org/abs/2612.31470",
-  "summary": "We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally regarded as a key component of a successful implementation. We mathematically compare the performance of the DQL with and without a target network in various learning scenarios. We do this by presenting a finite-time analysis for…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "Settling the query complexity of diffusion model sampling",
-  "link": "https://arxiv.org/abs/2612.31494",
-  "summary": "A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given approximate access to the scores $\\nabla \\ln \\pi_t$ along a diffusion. Prior works showed that it suffices for the number of score queries to scale linearly in the dimension $d$ of the distribution. A recent lower bound showed there exist…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
-  "link": "https://arxiv.org/abs/2612.31495",
-  "summary": "Generative AI models such as flow-matching generators produce plausible outputs that transform noise into data, but when used to model physical systems they typically do not enforce physical constraints. Physics-constrained generation is particularly valuable when real experimental data can be modelled by governing equations. This work investigates where physics should be placed within a…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-  "link": "https://arxiv.org/abs/2612.31531",
-  "summary": "Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly samples from a distribution over goals that is rarely made explicit. We formalize it as the posterior-averaged goal occupancy measure and introduce Kerl, an…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles",
-  "link": "https://arxiv.org/abs/2612.31542",
-  "summary": "Many neural methods for solving the Traveling Salesman Problem (TSP) follow the heatmap-guided Monte Carlo Tree Search (MCTS) paradigm, in which a neural network assigns a probability to each edge and MCTS uses those probabilities to guide an improvement search. The strongest of such methods train on solved TSP instances, but at scale, this supervision becomes a bottleneck: exact solvers are…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
-  "link": "https://arxiv.org/abs/2612.31546",
-  "summary": "Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues. We formulate text-guided protein region search and build a sequence-split benchmark whose grounded-retrieval…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
-  "link": "https://arxiv.org/abs/2612.31557",
-  "summary": "Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use. Knowledge-preserving fine-tuning methods keep a single fine-tuning run from erasing pretrained knowledge by placing low-rank adapters in directions that pretraining-like data…",
-  "source": "arXiv cs.LG",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.LG",
-  "ts": 1797915600
- },
- {
-  "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-  "link": "https://arxiv.org/abs/2612.31364",
-  "summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-  "link": "https://arxiv.org/abs/2612.31382",
-  "summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to integrate reports and determine what requires further assessment can become a bottleneck. We develop a Bayesian framework linking AI-assisted reports…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-  "link": "https://arxiv.org/abs/2612.31455",
-  "summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-  "link": "https://arxiv.org/abs/2612.31466",
-  "summary": "Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents rather than harms, and do not systematically map their locations. We present the first automated AI Harm Map, a public global map that geolocates reported AI harms by country of reporting, not necessarily…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Directed open-endedness: a framework for inhabitable stories",
-  "link": "https://arxiv.org/abs/2612.31511",
-  "summary": "What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-  "link": "https://arxiv.org/abs/2612.31537",
-  "summary": "The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-  "link": "https://arxiv.org/abs/2612.31555",
-  "summary": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-  "link": "https://arxiv.org/abs/2612.31562",
-  "summary": "Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the environment. Existing benchmarks often isolate these properties, rather than combine them into one platform. Pirates of America…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-  "link": "https://arxiv.org/abs/2612.31608",
-  "summary": "Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task through a selective-prediction framework, using a…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-  "link": "https://arxiv.org/abs/2612.31618",
-  "summary": "DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a shared hyperbolic space in which each taxon's entailment cone lies inside its parent's cone and does not overlap its siblings' cones. Unlike methods that classify barcodes by matching them against a…",
-  "source": "arXiv cs.AI",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.AI",
-  "ts": 1797915600
- },
- {
-  "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
-  "link": "https://arxiv.org/abs/2612.31549",
-  "summary": "Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential, there are several key limitations regarding their accuracy in screening papers and extracting key pieces of data from the full texts of papers. We use two base models (Qwen3-8B and GPT-5) and two agentic…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
-  "link": "https://arxiv.org/abs/2612.31572",
-  "summary": "AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is trustworthy only under a hidden premise, namely that the baselines received the same search effort as the method. The loop makes this premise fragile. It keeps editing and re-scoring the method while…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
-  "link": "https://arxiv.org/abs/2612.31590",
-  "summary": "AI engineering and formal verification share a doctrine: trust a model only where a machine can check it. We test it in AI-assisted peer review, a practice some venues now conditionally allow. In $\\texttt{refereekit}$, the model answers with page-cited quotations, deterministic scripts check each, and the model drafts the review from verified quotations. Across 100 recent arXiv papers, invented…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
-  "link": "https://arxiv.org/abs/2612.31614",
-  "summary": "Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO Interpretability Challenge asks whether such fragility can be predicted for a given model and problem from a single pass over the problem. Top-leading solutions, including the organisers' baseline, read the hidden states of a model on the problem and…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
-  "link": "https://arxiv.org/abs/2612.31619",
-  "summary": "Increasing the number of agents in a multi-agent team is a promising new axis for scaling, but most prior attempts have scaled only proprietary models, making teams costly to run and hard to analyze due to hidden reasoning. We instead ask how we can scale teams of smaller open-weight agents, and what kinds of problems can be tackled by such teams. To study these questions, we build OPENTEAM, a…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training",
-  "link": "https://arxiv.org/abs/2612.31639",
-  "summary": "Preference data based on real-user queries capture how people use language models in various tasks and contexts. Many examples, however, have limited value for post-training in their original form. Data-quality pipelines often approach this with selection: retain useful examples and discard the rest. We study a complementary question: can discarded examples instead be recycled to provide more…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
-  "link": "https://arxiv.org/abs/2612.31640",
-  "summary": "Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We propose SURE (Semi-supervised Uncertainty-weighted Representation-based External detection), a framework that trains a lightweight classifier on the LLM's hidden state representations to detect harmful…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
-  "link": "https://arxiv.org/abs/2612.31653",
-  "summary": "Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large language models (LLMs), idiomatic translation remains underexplored in under-resourced languages such as Bangla. We introduce the Bangla Idiom Translation Corpus (BIT-Corpus), a human-centered,…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "Unrelated Is Not Opposed: A Signed Scale for Meaning Preservation",
-  "link": "https://arxiv.org/abs/2612.31726",
-  "summary": "Meaning preservation metrics output a non-negative score and cannot represent opposition: MeaningBERT scores \"The price of gas rose this week\" and \"The price of gas fell this week\" at 76.42 out of 100. We propose a signed scale on that weights an existing similarity metric by the probability, given by a polarity head, that one sentence contradicts the other, so unrelated sentences score 0 and…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
- },
- {
-  "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-  "link": "https://arxiv.org/abs/2612.31735",
-  "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain…",
-  "source": "arXiv cs.CL",
-  "section": "arXiv papers",
-  "source_feed": "https://rss.arxiv.org/rss/cs.CL",
-  "ts": 1797915600
  }
 ]
