@@ -5,9 +5,49 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:09:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:10:59 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia funded an explosion of AI companies — now it might leave them hanging</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;If Google&amp;#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google&amp;#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The year AI hacked it all</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;2026 was the year of fibermaxxing, Robert Pattinson&amp;#x27;s omnipresence, and the Knicks&amp;#x27; historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
+      <link>https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature</guid>
+      <pubDate>Wed, 30 Dec 2026 11:00:48 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that&amp;#x27;s designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models</title>
       <link>https://arxiv.org/abs/2612.45397</link>
@@ -1747,56 +1787,6 @@
       <category>News</category>
       <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
       <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as &amp;quot;conservative&amp;quot; safeguards […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Friend’s AI pendant is now $999 per month</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</guid>
-      <pubDate>Wed, 23 Dec 2026 14:03:21 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a &amp;quot;much more premium experience,&amp;quot; according […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Meta is glasslighting me on smart glasses privacy</title>
-      <link>https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses</link>
-      <guid isPermaLink="true">https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses</guid>
-      <pubDate>Wed, 23 Dec 2026 12:30:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should&amp;#x27;ve eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>No human in the loop</title>
-      <link>https://www.theverge.com/features/1055139/no-human-in-the-loop</link>
-      <guid isPermaLink="true">https://www.theverge.com/features/1055139/no-human-in-the-loop</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Timeback is &amp;quot;the single best product I&amp;#x27;ve ever built, in four decades, by far.&amp;quot; - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>This $99 phone has a vibe-codable OS</title>
-      <link>https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</link>
-      <guid isPermaLink="true">https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</guid>
-      <pubDate>Wed, 23 Dec 2026 10:39:56 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Using AI to code your own custom apps is slowly taking off, and now there&amp;#x27;s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quoting Boris Cherny</title>
-      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
-      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
-      <dc:creator>Simon Willison</dc:creator>
-      <category>Newsletters &amp; blogs</category>
-      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
