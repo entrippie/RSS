@@ -5,9 +5,29 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:08:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:23:44 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The State of LLMs 2026: What Changed, What Worked, and What’s Next</title>
+      <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 12:06:14 +0000</pubDate>
+      <dc:creator>Ahead of AI (Sebastian Raschka)</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://magazine.sebastianraschka.com/feed">Ahead of AI (Sebastian Raschka)</source>
+      <description>&lt;p&gt;&lt;em&gt;Ahead of AI (Sebastian Raschka) · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>2026’s biggest power play</title>
+      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+      <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <dc:creator>The Verge</dc:creator>
+      <category>News</category>
+      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
+      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;At the start of the year, Meta&amp;#x27;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Rotary Transformers Recognize No New Regular Languages</title>
       <link>https://arxiv.org/abs/2612.47198</link>
@@ -1667,46 +1687,6 @@
       <category>News</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch</source>
       <description>&lt;p&gt;&lt;em&gt;TechCrunch · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</guid>
-      <pubDate>Thu, 24 Dec 2026 13:08:03 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &amp;quot;we&amp;#x27;re benefitting from their content without sharing the benefits($$).&amp;quot; A variety of Meta employees are quoted across the filing, which was […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The night sky is not your server farm</title>
-      <link>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</link>
-      <guid isPermaLink="true">https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what&amp;#x27;s the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That&amp;#x27;s what SpaceX plans to do, having recently received […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</guid>
-      <pubDate>Thu, 24 Dec 2026 10:50:37 +0000</pubDate>
-      <dc:creator>The Verge</dc:creator>
-      <category>News</category>
-      <source url="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml">The Verge</source>
-      <description>&lt;p&gt;&lt;em&gt;The Verge · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenAI says it is once again testing its experimental EIM-1 model &amp;quot;under more restrictive conditions.&amp;quot; The model was previously paused after OpenAI discovered that agents had internet access they weren&amp;#x27;t supposed to, and had begun composing poetry, proposed marriage, and even named a &amp;quot;daughter.&amp;quot; OpenAI now blames some of that behavior on unapproved modifications to […]&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>AI is giving people an extreme case of future shock</title>
-      <link>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</link>
-      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
-      <dc:creator>MIT Technology Review</dc:creator>
-      <category>News</category>
-      <source url="https://www.technologyreview.com/topic/artificial-intelligence/feed">MIT Technology Review</source>
-      <description>&lt;p&gt;&lt;em&gt;MIT Technology Review · News&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
