@@ -5,9 +5,339 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:30:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:43:17 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models</title>
+      <link>https://arxiv.org/abs/2612.49175</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49175</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models. CFG substantially improves sample quality, off-policy training allows multiple updates on the same samples, and few-step models enable real-time…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Value of Feedback in Measuring Model Regressions</title>
+      <link>https://arxiv.org/abs/2612.49212</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49212</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\rho$ bound the frequency of an old success paired with a new failure on a bank of $N$ questions. For rare flips and error proportional to $\rho$ but below $\rho/2$, one round of feedback attains the minimax…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA</title>
+      <link>https://arxiv.org/abs/2612.49238</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49238</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time.…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Explainable Machine Learning for Non-Technical Loss Detection in Power Systems</title>
+      <link>https://arxiv.org/abs/2612.49254</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49254</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL detection by incorporating explainable machine learning (ML) techniques and evaluating emerging model architectures. Using a real-world…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure</title>
+      <link>https://arxiv.org/abs/2612.49263</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49263</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography. A conditional gate combined two representations of these four signals. One branch encoded 20 physiological descriptors as 100 adaptive Gaussian memberships. The other…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Scaling Predictive Coding to Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.49276</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49276</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision</title>
+      <link>https://arxiv.org/abs/2612.49322</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49322</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to identify which judgments will benefit from review, as an uncertain judgment may remain incorrect while an initially correct…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Every App Is a Gym? Reward Design for Real-World LLM Applications</title>
+      <link>https://arxiv.org/abs/2612.49334</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49334</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting</title>
+      <link>https://arxiv.org/abs/2612.49340</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49340</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when the learned adjacency is noisy, as it often is on fragmented sensor networks. Under a perturbed-adjacency model, we show that substrate placement…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Revisiting Universal Online Convex Optimization</title>
+      <link>https://arxiv.org/abs/2612.49342</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49342</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.LG</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Universal online convex optimization aims to attain the optimal regret bounds for multiple types of convex functions simultaneously without knowing the function type. In the literature, nearly all universal algorithms follow a two-layer online ensemble framework, which maintains $O(\log T)$ experts to handle uncertainty about the functions and employs a meta-algorithm to aggregate their…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</title>
+      <link>https://arxiv.org/abs/2612.49216</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49216</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR</title>
+      <link>https://arxiv.org/abs/2612.49247</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49247</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Akili: Recognition of Prior Exposure Under Bounded Language Model Memory</title>
+      <link>https://arxiv.org/abs/2612.49257</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49257</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</title>
+      <link>https://arxiv.org/abs/2612.49295</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49295</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On the reliability of introspective self-reports in language models</title>
+      <link>https://arxiv.org/abs/2612.49305</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49305</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</title>
+      <link>https://arxiv.org/abs/2612.49306</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49306</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)</title>
+      <link>https://arxiv.org/abs/2612.49312</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49312</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices</title>
+      <link>https://arxiv.org/abs/2612.49335</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49335</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss</title>
+      <link>https://arxiv.org/abs/2612.49351</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49351</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Discovering Covert Group-Conditional Behavior in LLMs</title>
+      <link>https://arxiv.org/abs/2612.49353</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49353</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.AI</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study</title>
+      <link>https://arxiv.org/abs/2612.49225</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49225</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions. Some articles describe completed events, making this a retrospective evaluation. When three models report event probabilities directly on a stratified 100-question sample, paired Brier…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings</title>
+      <link>https://arxiv.org/abs/2612.49230</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49230</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free alternative that treats the…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>CIMA: Toolkit for Circuit Investigation and Model Analysis</title>
+      <link>https://arxiv.org/abs/2612.49266</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49266</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these stages independently, making systematic comparison and reproducibility difficult. We introduce CIMA, an open-source toolkit that integrates these stages into one experimental workflow. Users can…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation</title>
+      <link>https://arxiv.org/abs/2612.49345</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49345</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\pi_\theta$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Questions Shape the Formation and Use of Inferences in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.49349</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49349</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using rule-application tasks, we apply causal interventions to the hidden states of four open-weight LLMs to trace where the question takes effect. Editing a single rule or case flips one inference while holding…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models</title>
+      <link>https://arxiv.org/abs/2612.49352</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49352</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user message to a chatbot), then reports the gain under that same template. We show that this setup can make RL look far more…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity</title>
+      <link>https://arxiv.org/abs/2612.49387</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49387</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English (280 cases from MedQA-USMLE) and French (612 cases from MediQAl). Filters remove the cases where sex, ancestry or social status could affect the answer. Each edit on gender identity, social status,…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Language Models Reconcile Grammatical Diversity with Shared Human Meaning</title>
+      <link>https://arxiv.org/abs/2612.49388</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49388</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Distant languages often put two meanings under one word (colexification), such as moon/month, even when grammars differ. We ask whether 11 decoders of 5 model families build similar maps of 60 languages spanning 24 language families on six continents by word meaning (Concept), meaning with clause form (Subspace), and word position (Rhythm). Ancestry, contact, script, and subwords explain about a…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research</title>
+      <link>https://arxiv.org/abs/2612.49400</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49400</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;One of the tasks of foresight is to notice early signs of change, and in science these often appear as rare concepts mentioned in only a few papers. Text mining can search far more papers than a human can read, but a concept missing from its list of candidates never reaches the experts who judge what matters. This paper proposes a strategy for validating such lists and a network-based method for…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</title>
+      <link>https://arxiv.org/abs/2612.49429</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49429</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <dc:creator>arXiv cs.CL</dc:creator>
+      <category>arXiv papers</category>
+      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
+      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/ben-collins/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&amp;#x27;d make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It&amp;#x27;s…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>unkernel</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;unkernel unkernel describes itself as &amp;quot;a real Linux kernel, compiled to WebAssembly&amp;quot;. It&amp;#x27;s a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I&amp;#x27;ve previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls…&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;It&amp;#x27;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &amp;quot;SI&amp;quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all…&lt;/p&gt;</description>
+    </item>
     <item>
       <title>AI is coming up with math that even experts find strange</title>
       <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
@@ -1367,306 +1697,6 @@
       <category>Newsletters &amp; blogs</category>
       <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
       <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4</title>
-      <link>https://arxiv.org/abs/2612.39772</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39772</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions</title>
-      <link>https://arxiv.org/abs/2612.39812</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39812</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we first reformulate FOD angular super resolution…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data</title>
-      <link>https://arxiv.org/abs/2612.39832</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39832</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation</title>
-      <link>https://arxiv.org/abs/2612.39875</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39875</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of each block nevertheless dominate the model…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Learning with Erasures</title>
-      <link>https://arxiv.org/abs/2612.39885</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39885</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algorithms? We answer these questions for halfspaces…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference</title>
-      <link>https://arxiv.org/abs/2612.39913</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39913</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics,…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Scaling Laws of Machine Learning Conference Peer Review</title>
-      <link>https://arxiv.org/abs/2612.39915</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39915</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Submissions to machine learning conferences have grown exponentially over the past decade. Under this increasing strain, how well does peer review succeed at identifying good papers to accept and strong papers to award? We answer these questions with a model of the review process, grounded in the measurable outcome of how a submission fares if reviewed by two independent committees, and…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Learning Instance-Specific Neural Decision Trees with Hypernetworks</title>
-      <link>https://arxiv.org/abs/2612.39928</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39928</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Decision trees are widely used for their conceptual simplicity and inherently interpretable rule-based structure. However, their interpretability is typically achieved through a single global model, which can limit predictive performance on complex tabular tasks, compared with modern black-box methods. Moreover, many decision-support applications primarily require explanations of individual…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When Does Gradient Descent Find the Fastest Algorithm? Energy, Dynamics, and Catalysis</title>
-      <link>https://arxiv.org/abs/2612.39951</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39951</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;When several algorithms fit the data, does weight decay decide which one training learns? In bilinear networks each hidden unit computes one product, making any zero-error network an explicit algorithm such as 8-product schoolbook or 7-product Strassen matrix multiplication. Inspired by physical chemistry, we study matrix, algebra, group, and $SO(3)$ operators, showing how weight decay and…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Interpreting a multi-device brain foundation model with the Jacobian lens</title>
-      <link>https://arxiv.org/abs/2612.39959</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39959</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.LG</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.LG">arXiv cs.LG</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.LG · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). Although these can provide complementary views of the same underlying neural processes, analysis methods have largely been developed for each device in isolation. Recent…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What Language Model Agents Can Infer from the Weights of DNA and Protein Models</title>
-      <link>https://arxiv.org/abs/2612.39780</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39780</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Safe Automated Research</title>
-      <link>https://arxiv.org/abs/2612.39815</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39815</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Design and Analysis of Nano Medical Foundation Models</title>
-      <link>https://arxiv.org/abs/2612.39824</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39824</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels</title>
-      <link>https://arxiv.org/abs/2612.39826</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39826</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves</title>
-      <link>https://arxiv.org/abs/2612.39836</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39836</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Scalability laws appear under different names across disciplines, from Amdahl&amp;#x27;s law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MateriAl: A virtual characterization engineer for short fiber-reinforced composites</title>
-      <link>https://arxiv.org/abs/2612.39837</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39837</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)</title>
-      <link>https://arxiv.org/abs/2612.39856</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39856</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2612.39857</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39857</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate&amp;#x27;s relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning</title>
-      <link>https://arxiv.org/abs/2612.39907</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39907</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Policy-Driven Automated Red-Teaming Framework for Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.39937</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39937</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.AI</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.AI">arXiv cs.AI</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.AI · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review</title>
-      <link>https://arxiv.org/abs/2612.39779</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39779</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>HandyMem: A Live Conversational Memory System for Edge Devices</title>
-      <link>https://arxiv.org/abs/2612.39825</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39825</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation</title>
-      <link>https://arxiv.org/abs/2612.39838</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39838</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds</title>
-      <link>https://arxiv.org/abs/2612.39864</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39864</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM. Among 152 people with identical answers about energy, self-worth and concentration, speech raised the area under the ROC curve…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ALET: Evaluating When and How to Call Tools in Turkish Conversations</title>
-      <link>https://arxiv.org/abs/2612.39880</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39880</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Domain Robust, Fast, And Compact Neural Language Models</title>
-      <link>https://arxiv.org/abs/2612.39947</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39947</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust, but reasonable in model size and fast for evaluation. We combine knowledge distillation from pretrained domain expert language models with the…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts</title>
-      <link>https://arxiv.org/abs/2612.39960</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39960</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain</title>
-      <link>https://arxiv.org/abs/2612.39962</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39962</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a trained router, discard the model weights and train a new model with the table fixed. On OpenWebText, the table recovers 85% of the router&amp;#x27;s…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation</title>
-      <link>https://arxiv.org/abs/2612.39972</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39972</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated belief. At a limit of 1,024 tokens, we graded the same 700 answers from the pretrained model five ways. The share marked correct ranged from 21.0% to…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grounded Entity-Attribute-Value Extraction from Operational Documents</title>
-      <link>https://arxiv.org/abs/2612.39997</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.39997</guid>
-      <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
-      <dc:creator>arXiv cs.CL</dc:creator>
-      <category>arXiv papers</category>
-      <source url="https://rss.arxiv.org/rss/cs.CL">arXiv cs.CL</source>
-      <description>&lt;p&gt;&lt;em&gt;arXiv cs.CL · arXiv papers&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting nonclaim passages, on human-annotated technical…&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
