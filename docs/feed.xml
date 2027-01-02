@@ -5,9 +5,19 @@
     <link>https://github.com/entrippie/RSS</link>
     <description>Curated machine learning and AI news, lab blogs, newsletters, and arXiv papers.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:58:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:33:27 +0000</lastBuildDate>
     <ttl>360</ttl>
     <atom:link href="https://entrippie.github.io/RSS/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No more trivial problems</title>
+      <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/2/trivial/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:01:52 +0000</pubDate>
+      <dc:creator>Simon Willison</dc:creator>
+      <category>Newsletters &amp; blogs</category>
+      <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+      <description>&lt;p&gt;&lt;em&gt;Simon Willison · Newsletters &amp;amp; blogs&lt;/em&gt;&lt;/p&gt;&lt;p&gt;I used to joke that if a programmer said something was &amp;quot;trivial&amp;quot; it meant they knew how to build it, and &amp;quot;non-trivial&amp;quot; meant they did not know how to build it. Sadly that joke doesn&amp;#x27;t work so well any more, because imagination-class models make almost everything &amp;quot;trivial&amp;quot; by that definition. Tags: programming , coding-agents&lt;/p&gt;</description>
+    </item>
     <item>
       <title>My AI Predictions for 2027</title>
       <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
